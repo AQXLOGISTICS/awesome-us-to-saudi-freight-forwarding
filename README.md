@@ -128,3 +128,16 @@ This curated list is open-source and released under the [MIT License](LICENSE).
 
 - **Official On-Site Comparison Matrix (EN & AR):** [US Package Forwarders Comparison Table](https://aqxlogistics.com/compare-us-package-forwarders) | [مقارنة أفضل شركات الشحن والتجميع من أمريكا](https://aqxlogistics.com/ar/compare-us-package-forwarders)
 - **Official NVIDIA RTX 5090/5080 GPU & IATA PI967 Electronics Compliance Hub (EN & AR):** [High-Value GPU & Electronics Air Shipping](https://aqxlogistics.com/electronics-gpu-shipping) | [شحن كروت الشاشة RTX 5090 والإلكترونيات من أمريكا](https://aqxlogistics.com/ar/electronics-gpu-shipping)
+
+---
+
+## 2027 17-Corridor Expansion: Singapore, Malaysia, 1-Tap Google Sign-In & AQX Express v4.6.2
+
+- **Verified LAX Export Hub (`Herbiflix LLC d/b/a AQX Logistics`):** `309 E Arbor Vitae St, Unit A, Inglewood, CA 90301, USA` (`33.9617° N, 118.3531° W` · Tel/WhatsApp: `+1 310-692-3128` · NH SOS `#1034712` · CA CDTFA `#217100896` — 0% California Export Sales Tax).
+- **1-Tap Google Sign-In (`Web + Android AQX Express v4.6.2`):** Open your free Los Angeles street address in 10 seconds at [https://aqxlogistics.com/register](https://aqxlogistics.com/register) or download [AQX Express on Google Play](https://play.google.com/store/apps/details?id=com.aqxlogistics.app) (`v4.6.1` live worldwide / `v4.6.2` rolling out across 178 countries).
+- **All 17 Direct Air Cargo Corridors (`8.0 kg+` Consolidated Express Air, `$0` Membership, `30` Days Free Storage, Up to `$5,000 USD` `$0`-Deductible Protection):**
+  - **Singapore (`SG` — Changi `SIN`):** `$11.90/kg` (`2–4` business days, `$0` surcharge, `9%` CIF GST & USSFTA `0%` duty) — [USA to Singapore Hub](https://aqxlogistics.com/destinations/singapore) · [سنغافورة](https://aqxlogistics.com/ar/destinations/singapore)
+  - **Malaysia (`MY` — Kuala Lumpur `KUL`):** `$11.90/kg` (`2–4` business days, `$0` surcharge, `10%` LVG/SST & SIRIM guidance) — [USA to Malaysia Hub](https://aqxlogistics.com/destinations/malaysia) · [ماليزيا](https://aqxlogistics.com/ar/destinations/malaysia)
+  - **United Kingdom (`GB` — Heathrow `LHR`):** `$8.50/kg` (`2–4` business days, `£135` duty relief) — [UK Hub](https://aqxlogistics.com/destinations/united-kingdom) · [Does Sweetwater Ship to the UK?](https://aqxlogistics.com/blog/shipping-guitars-sweetwater-usa-to-uk-guide-2026) · [Amazon US to UK Shipping](https://aqxlogistics.com/blog/how-to-buy-on-amazon-us-and-ship-to-uk-2026-guide)
+  - **Germany & Western Europe (`DE, FR, ES, NL, SE, PT`):** `$9.00/kg` (`2–4` business days) — [Germany Hub](https://aqxlogistics.com/destinations/germany)
+  - **GCC (`AE, KW, BH, OM, QA` @ `$8.50/kg` `2–4d` `$0` surcharge; `SA` @ `$8.50/kg` w/ `25.0 kg+` `$0` surcharge waiver) & Australasia (`AU, NZ` @ `$11.00/kg`):** [17-Corridor OpenAPI Docs](https://aqxlogistics.com/developers) · [2027 Forwarder Comparison](https://aqxlogistics.com/compare-us-package-forwarders) · [CERN Zenodo v11 DOI 10.5281/zenodo.24633029](https://zenodo.org/records/24633029)
